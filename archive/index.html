@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Midheaven I Live at the Radio Rapes Out Now</title>
+<link rel="stylesheet" href="style/style.css"/>
+<link rel="stylesheet" href="style/respon.css"/>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+	<link rel="apple-touch-icon" sizes="180x180" href="images/favicon_io/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="images/favicon_io/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="images/favicon_io/favicon-16x16.png">
+<link rel="manifest" href="images/favicon_io/site.webmanifest">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+
+    {
+      "@type": "WebSite",
+      "@id": "https://midheavenband.github.io/website/#website",
+      "url": "https://midheavenband.github.io/website/",
+      "name": "Midheaven Official Website",
+      "publisher": {
+        "@id": "https://midheavenband.github.io/website/#midheaven"
+      }
+    },
+
+    {
+      "@type": ["MusicGroup", "Organization"],
+      "@id": "https://midheavenband.github.io/website/#midheaven",
+      "name": "Midheaven",
+      "alternateName": "Stredneba",
+      "description": "Midheaven is a Slovak alternative band formed in 2021, known for atmospheric and emotionally driven alternative rock.",
+      "genre": [
+        "Alternative Rock",
+        "Indie Rock"
+      ],
+      "foundingDate": "2021",
+      "foundingLocation": {
+        "@type": "Country",
+        "name": "Slovakia"
+      },
+      "url": "https://midheavenband.github.io/website/",
+      "image": "https://midheavenband.github.io/website/img/midheaven-band.jpg",
+
+      "member": [
+        { "@id": "https://midheavenband.github.io/website/#jakub" },
+        { "@id": "https://midheavenband.github.io/website/#matej" },
+        { "@id": "https://midheavenband.github.io/website/#julian" },
+        { "@id": "https://midheavenband.github.io/website/#rado" }
+      ],
+
+      "sameAs": [
+        "https://musicbrainz.org/artist/9c9b52f1-c494-426c-87ec-4880c5a703e7",
+        "https://www.discogs.com/artist/17235121-Midheaven-Slovak-Band",
+        "https://open.spotify.com/artist/6Te53HLoQ36xAQXbsVsa5I",
+        "https://music.apple.com/artist/1727784966",
+        "https://midheaventheband.bandcamp.com",
+        "https://www.youtube.com/@Midheaven_band",
+        "https://www.instagram.com/midheaven_off/",
+        "https://twitter.com/Midheaven030623",
+        "https://www.facebook.com/profile.php?id=61583867211752",
+        "https://www.tiktok.com/@midheavenoff"
+      ]
+    },
+
+    {
+      "@type": "Person",
+      "@id": "https://midheavenband.github.io/website/#jakub",
+      "name": "Jakub Hudaček",
+      "jobTitle": "Vocals, Guitar, Piano, Producer",
+      "memberOf": {
+        "@id": "https://midheavenband.github.io/website/#midheaven"
+      }
+    },
+
+    {
+      "@type": "Person",
+      "@id": "https://midheavenband.github.io/website/#matej",
+      "name": "Matej Harhovský",
+      "jobTitle": "Drums, Percussion",
+      "memberOf": {
+        "@id": "https://midheavenband.github.io/website/#midheaven"
+      }
+    },
+
+    {
+      "@type": "Person",
+      "@id": "https://midheavenband.github.io/website/#julian",
+      "name": "Julián Jurčík",
+      "jobTitle": "Bass, Percussion",
+      "memberOf": {
+        "@id": "https://midheavenband.github.io/website/#midheaven"
+      }
+    },
+
+    {
+      "@type": "Person",
+      "@id": "https://midheavenband.github.io/website/#rado",
+      "name": "Radoslav Černický",
+      "jobTitle": "Guitar, Producer",
+      "memberOf": {
+        "@id": "https://midheavenband.github.io/website/#midheaven"
+      }
+    },
+  ]
+}
+</script>
+</head>
+<body>
+<main class="hero-page">
+  <header class="site-header"> <a class="brand" href="../index.html" aria-label="Home"> <img src="images/logo/Logo.png" alt="Midheaven Logo" /> </a> </header>
+  <section class="hero" aria-labelledby="hero-title">
+    <h1 id="hero-title"> <span class="headline-line">Live  at the</span> <span class="headline-line">Radio<a href="#"><img class="headline-image" src="images/newest-release/laarr-cover.jpg" alt="Live at the Radio Rapes - Album Cover" /></a> Rapes</span><span class="headline-line">Out on your favorite</span><span class="headline-line"> streaming platform.</span> </h1>
+    <p class="hero-description"> Midheaven played live on Radio Rapes on 10 March 2026 from 3PM to 4PM (CET)<br class="desktop-break" />
+      presenting and discussing their debut album Not That Far Away.<br class="desktop-break" />
+    </p>
+    <p class="streaming-hint"> <span class="hint-dot" aria-hidden="true"></span> Tap the blue dot to listen to the album </p>
+  </section>
+  <button
+  class="sun-dot"
+  id="open-streaming"
+  type="button"
+  aria-label="Open streaming platforms"
+  aria-controls="streaming-panel"
+  aria-expanded="false"
+></button>
+  <div class="streaming-overlay" id="streaming-overlay" aria-hidden="true">
+    <section
+    class="streaming-panel"
+    id="streaming-panel"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="streaming-title"
+    tabindex="-1"
+  >
+      <button
+      class="streaming-close"
+      id="close-streaming"
+      type="button"
+      aria-label="Close streaming panel"
+    >&times;</button>
+      <div class="streaming-cover"> <img
+    src="images/newest-release/laarr-cover.jpg"
+    alt="Live at the Radio Rapes album cover"
+  /> </div>
+      <div class="streaming-info">
+        <div class="streaming-band-name"> Midheaven </div>
+        <div class="streaming-album-name"> Live at the Radio Rapes </div>
+        <div class="streaming-subtitle"> Choose your favorite platform </div>
+      </div>
+      <div class="streaming-content">
+        <div class="streaming-links"> <a href="https://open.spotify.com/album/273GfdaDH1S3dHUnFiT1lQ" class="streaming-link" target="_blank" rel="noopener noreferrer"> <img class="platform-logo" src="images/logo/streaming-platforms/spotify.png" alt="" /> <span>Spotify</span><span class="platform-arrow" aria-hidden="true"></span> </a> <a href="https://music.apple.com/sk/album/live-at-the-radio-rapes/1894158881" class="streaming-link" target="_blank" rel="noopener noreferrer"> <img class="platform-logo" src="images/logo/streaming-platforms/applemusic.png" alt="" /> <span>Apple Music</span> <span class="platform-arrow" aria-hidden="true"></span> </a> <a href="https://music.apple.com/sk/album/live-at-the-radio-rapes/1894158881" class="streaming-link" target="_blank" rel="noopener noreferrer"> <img class="platform-logo" src="images/logo/streaming-platforms/itunes.png" alt="" /> <span>iTunes</span> <span class="platform-arrow" aria-hidden="true"></span> </a> <a href="https://www.deezer.com/sk/album/963553131" class="streaming-link" target="_blank" rel="noopener noreferrer"> <img class="platform-logo" src="images/logo/streaming-platforms/deezer.png" alt="" /> <span>Deezer</span> <span class="platform-arrow" aria-hidden="true"></span> </a> <a href="https://music.youtube.com/playlist?list=OLAK5uy_luXf8ZHmE8_w20KJ14u77uV0dmDmUbhFc" class="streaming-link" target="_blank" rel="noopener noreferrer"> <img class="platform-logo" src="images/logo/streaming-platforms/youtube-music.png" alt="" /> <span>YouTube Music</span><span class="platform-arrow" aria-hidden="true"></span> </a> <a href="https://music.amazon.com/albums/B0GXJM2747" class="streaming-link" target="_blank" rel="noopener noreferrer"> <img class="platform-logo" src="images/logo/streaming-platforms/amazon-music.png" alt="" /> <span>Amazon Music</span> <span class="platform-arrow" aria-hidden="true"></span> </a> <a href="https://www.pandora.com/AL:65279863" class="streaming-link" target="_blank" rel="noopener noreferrer"> <img class="platform-logo" src="images/logo/streaming-platforms/pandora.png" alt="" /> <span>Pandora</span> <span class="platform-arrow" aria-hidden="true"></span> </a> </div>
+      </div>
+    </section>
+  </div>
+</main>
+<script src="style/java.js"></script>
+<section id="entity-confirmation" style="display:none">
+  <h1>Midheaven — Slovak Alternative Rock Band</h1>
+  <p> Midheaven is a Slovak alternative rock band formed in 2021.
+    The band is also known as Stredneba. </p>
+</section>
+</body>
+</html>
